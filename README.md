@@ -1,4 +1,4 @@
-# Qira Night Out — MCP server for the Las Vegas demo
+# Night Out — MCP server for demo
 
 Poster → "find tickets for my family this Saturday" → a whole evening plan in one tool call:
 best showtime (after Allen's tennis, 4 seats together), drive time, dinner nearby, weather,

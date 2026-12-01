@@ -51,7 +51,7 @@ restaurant list in `src/seed.js` are invented. Ramayana's runtime and US rating 
 GPT-Live delegation (OpenAI calls the server directly, so it must be deployed):
 
 ```json
-{ "type": "mcp", "server_label": "qira_night_out",
+{ "type": "mcp", "server_label": "night_out",
   "server_url": "https://night-out.<you>.workers.dev/mcp",
   "headers": { "x-demo-key": "<DEMO_KEY>" }, "require_approval": "never" }
 ```

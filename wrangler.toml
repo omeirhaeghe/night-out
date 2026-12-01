@@ -1,0 +1,18 @@
+name = "qira-night-out"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+
+[observability]
+enabled = true
+
+[vars]
+# auto = try live APIs (fast timeouts) and fall back to seeded data; seeded = never call out (stage-safe).
+MODE = "auto"
+# Pin the demo day (YYYY-MM-DD). Empty = "this coming Saturday" in Las Vegas time.
+DEMO_DATE = ""
+
+# Secrets (set with `npx wrangler secret put NAME`, or in .dev.vars locally):
+#   DEMO_KEY           required header value for /mcp (x-demo-key or Authorization: Bearer)
+#   TMDB_TOKEN         TMDB v4 read token (cast, poster, trailer)
+#   GOOGLE_PLACES_KEY  Places API (New) key (dinner near the cinema)
+#   NTFY_TOPIC         ntfy.sh topic to push the plan to the phone

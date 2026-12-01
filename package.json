@@ -1,0 +1,11 @@
+{
+  "name": "qira-night-out",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.dev.vars scripts/dev.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test",
+    "deploy": "npx wrangler deploy"
+  }
+}

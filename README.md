@@ -11,7 +11,7 @@ No dependencies. Runs on plain Node locally and as a Cloudflare Worker.
 ```sh
 cp .dev.vars.example .dev.vars   # optional: keys, DEMO_KEY
 npm run dev                      # http://localhost:8787/mcp
-npm run demo                     # walks the stage script, prints what Qira says + timings
+npm run demo                     # walks the stage script, prints what app says + timings
 npm test
 ```
 
@@ -52,16 +52,16 @@ GPT-Live delegation (OpenAI calls the server directly, so it must be deployed):
 
 ```json
 { "type": "mcp", "server_label": "qira_night_out",
-  "server_url": "https://qira-night-out.<you>.workers.dev/mcp",
+  "server_url": "https://night-out.<you>.workers.dev/mcp",
   "headers": { "x-demo-key": "<DEMO_KEY>" }, "require_approval": "never" }
 ```
 
-Claude Code, for poking at it: `claude mcp add --transport http qira http://localhost:8787/mcp`
+Claude Code, for poking at it: `claude mcp add --transport http  http://localhost:8787/mcp`
 
 ## Deploy
 
 ```sh
 npx wrangler secret put DEMO_KEY      # plus TMDB_TOKEN / GOOGLE_PLACES_KEY / NTFY_TOPIC if you have them
 npm run deploy
-npm run demo -- https://qira-night-out.<you>.workers.dev/mcp <DEMO_KEY>
+npm run demo -- https://night-out.<you>.workers.dev/mcp <DEMO_KEY>
 ```
